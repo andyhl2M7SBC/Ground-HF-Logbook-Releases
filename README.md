@@ -56,9 +56,9 @@ Local package integrity and cleanliness checks passed for v1.0.1. Wider independ
 
 ## Application preview
 
-![Ground HF Logbook interface with illustrative sample records](Artwork/Ground-HF-Logbook-demo.png)
+![Ground HF Logbook v1.0.1 operating interface](Artwork/Screenshot%202026-11-29%20at%2022.43.49.png)
 
-*Earlier interface preview with fictional demonstration rows. The current v1.0.1 layout includes further developments; no personal station details or real contacts are shown in this preview.*
+*Ground HF Logbook v1.0.1 in operation, showing the updated toolbar, DX Cluster and DXCC controls, and paginated QSO table.*
 
 ## Documentation
 
